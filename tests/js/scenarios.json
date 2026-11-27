@@ -1,0 +1,56 @@
+{
+  "$comment": "Shared cross-validation scenarios for the JS core and the Python reference. Coordinates are [row, col]; walls are \"r,c\" keys; cost is paid when moving INTO a cell.",
+  "corridor": {
+    "rows": 1, "cols": 5, "walls": [], "cost": {},
+    "start": [0, 0], "goal": [0, 4], "algorithm": "astar", "heuristic": "manhattan"
+  },
+  "two-routes": {
+    "rows": 3, "cols": 6,
+    "walls": ["1,2"],
+    "cost": { "0,1": 5, "0,2": 5, "0,3": 5 },
+    "start": [1, 0], "goal": [1, 5],
+    "algorithm": "astar", "heuristic": "manhattan",
+    "$note": "two equal-length detours; the top one crosses expensive terrain (cost 5 cells), the bottom one is all cost 1. BFS is step-optimal but may pay more; UCS/A* must pay 7."
+  },
+  "no-path": {
+    "rows": 3, "cols": 3,
+    "walls": ["0,1", "1,1", "2,1"],
+    "cost": {},
+    "start": [1, 0], "goal": [1, 2],
+    "algorithm": "astar", "heuristic": "manhattan"
+  },
+  "terrain-maze": {
+    "rows": 7, "cols": 9,
+    "walls": ["0,4", "1,4", "2,4", "4,4", "5,4", "6,4", "3,7", "2,7"],
+    "cost": { "2,1": 4, "2,2": 4, "2,3": 4, "5,2": 9, "1,6": 6, "4,6": 3, "4,7": 3, "4,8": 3 },
+    "start": [3, 0], "goal": [5, 8],
+    "algorithm": "astar", "heuristic": "manhattan"
+  },
+  "same-cell": {
+    "rows": 3, "cols": 3, "walls": [], "cost": {},
+    "start": [1, 1], "goal": [1, 1],
+    "algorithm": "astar", "heuristic": "manhattan"
+  },
+  "blocked-start": {
+    "rows": 3, "cols": 3,
+    "walls": ["1,1"],
+    "cost": {},
+    "start": [1, 1], "goal": [0, 0],
+    "algorithm": "astar", "heuristic": "manhattan"
+  },
+  "inadmissible": {
+    "rows": 7, "cols": 9,
+    "walls": ["0,4", "1,4", "2,4", "4,4", "5,4", "6,4", "3,7", "2,7"],
+    "cost": { "2,1": 4, "2,2": 4, "2,3": 4, "5,2": 9, "1,6": 6, "4,6": 3, "4,7": 3, "4,8": 3 },
+    "start": [3, 0], "goal": [5, 8],
+    "algorithm": "astar", "heuristic": "manhattan2",
+    "$note": "same grid as terrain-maze with the deliberately inadmissible h = 2 x manhattan"
+  },
+  "weighted": {
+    "rows": 7, "cols": 9,
+    "walls": ["0,4", "1,4", "2,4", "4,4", "5,4", "6,4", "3,7", "2,7"],
+    "cost": { "2,1": 4, "2,2": 4, "2,3": 4, "5,2": 9, "1,6": 6, "4,6": 3, "4,7": 3, "4,8": 3 },
+    "start": [3, 0], "goal": [5, 8],
+    "algorithm": "wastar", "heuristic": "manhattan", "weight": 3
+  }
+}
