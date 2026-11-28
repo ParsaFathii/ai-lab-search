@@ -4,8 +4,8 @@
 
 **محیط تعاملی و گام‌به‌گام برای یادگیری الگوریتم‌های جست‌وجوی ناآگاه و آگاه روی شبکه‌ی قابل‌ویرایش — دوزبانه (فارسی/انگلیسی)، بدون نیاز به نصب.**
 
-[![CI](https://img.shields.io/badge/CI-passing-brightgreen)](https://github.com/ParsaFathii/ai-lab-search/actions)
-[![Demo](https://img.shields.io/badge/دمو-آنلاین-4f46e5)](https://parsafathii.github.io/ai-lab-search/)
+[![CI](https://github.com/ParsaFathii/ai-lab-search/actions/workflows/ci.yml/badge.svg)](https://github.com/ParsaFathii/ai-lab-search/actions)
+[![Demo](https://img.shields.io/badge/Live-Demo-4f46e5)](https://parsafathii.github.io/ai-lab-search/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
 
 **🔗 اجرای آنلاین:** <https://parsafathii.github.io/ai-lab-search/>
@@ -93,7 +93,7 @@ $$f(n) = g(n) + w\cdot h(n)$$
 
 **حرکت چهارجهته و هیورستیک‌ها:** برای خانه‌ی $n=(r_n,c_n)$ و هدف $(r_g,c_g)$:
 
-$$h_{\text{manhattan}} = |r_n-r_g| + |c_n-c_g|, \quad h_{\text{chebyshev}} = \max(|r_n-r_g|,|c_n-c_g|)$$
+$$h_{\text{manhattan}} = |r_n-r_g| + |c_n-c_g| \quad h_{\text{chebyshev}} = \max(|r_n-r_g|,|c_n-c_g|$$
 
 $$h_{\text{euclidean}} = \sqrt{(r_n-r_g)^2+(c_n-c_g)^2}, \quad h_{\text{manhattan2}} = 2\,h_{\text{manhattan}}$$
 
