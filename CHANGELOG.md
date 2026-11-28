@@ -4,6 +4,15 @@ All notable changes to this project are documented here. The format follows
 Keep a Changelog (https://keepachangelog.com/en/1.1.0/) and the project uses
 Semantic Versioning (https://semver.org/).
 
+## [1.0.1] - 2026-11-28
+
+### Fixed
+- Badge labels are now English (shields.io garbles Persian text) and the CI
+  badge shows the live workflow status in both READMEs.
+- Two punctuation typos in the Persian README.
+- The live demo now publishes through the Pages workflow after enabling
+  GitHub Actions as the Pages source.
+
 ## [1.0.0] - 2026-11-27
 
 ### Added
