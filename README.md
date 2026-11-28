@@ -287,7 +287,7 @@ A* همان مسیر بهینه‌ی UCS را با کمتر از نصف بازد
 
 1. Hart, P. E., Nilsson, N. J., Raphael, B. (1968). *A Formal Basis for the Heuristic Determination of Minimum Cost Paths*. IEEE Transactions on Systems Science and Cybernetics, 4(2), 100–107.
 2. Dijkstra, E. W. (1959). *A Note on Two Problems in Connexion with Graphs*. Numerische Mathematik, 1, 269–271.
-3. Dechter، R., Pearl, J. (1985). *Generalized Best-First Search Strategies and the Optimality of A\**. Journal of the ACM, 32(3), 505–536.
+3. Dechter, R., Pearl, J. (1985). *Generalized Best-First Search Strategies and the Optimality of A\**. Journal of the ACM, 32(3), 505–536.
 4. Russell, S., Norvig, P. (2021). *Artificial Intelligence: A Modern Approach* (4th ed., Global Edition), فصل‌های ۳–۴ (جست‌وجو) و ۵ (CSP).
 5. Felner, A. (2018). *Dijkstra's Algorithm versus Uniform Cost Search or a Case Against Dijkstra's Algorithm*. SoCS.
 6. مستندات رسمی صف اولویت پایتون: [heapq](https://docs.python.org/3/library/heapq.html) و از سمت جاوااسکریپت، الگوریتم heap دودویی موجود در `src/core.js`.
