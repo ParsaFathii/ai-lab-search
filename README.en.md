@@ -2,7 +2,7 @@
 
 **An interactive, step-by-step environment for learning uninformed and informed search algorithms on an editable grid — bilingual (Persian/English), zero installation.**
 
-[![CI](https://img.shields.io/badge/CI-passing-brightgreen)](https://github.com/ParsaFathii/ai-lab-search/actions)
+[![CI](https://github.com/ParsaFathii/ai-lab-search/actions/workflows/ci.yml/badge.svg)](https://github.com/ParsaFathii/ai-lab-search/actions)
 [![Demo](https://img.shields.io/badge/Live-Demo-4f46e5)](https://parsafathii.github.io/ai-lab-search/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
 
